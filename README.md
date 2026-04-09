@@ -41,9 +41,10 @@ streamlit run app.py
 Open browser:
 
 http://localhost:8501
+```
+---
 
-
-##📁 Project Structure
+## 📁 Project Structure
 shopping_advisor/
 │
 ├── app.py
@@ -68,15 +69,17 @@ shopping_advisor/
 ├── requirements.txt
 └── README.md
 
+---
 
-##💬 Example Queries
+## 💬 Example Queries
 Best smartphone under 100,000 PKR
 Gaming laptop under 200,000 PKR with RTX GPU
 Laptop for programming and design under 3 lakh
 Noise cancelling headphones under 50,000 PKR
 Best camera phone with strong battery
+---
 
-##🎨 Features
+## 🎨 Features
 Multi-agent LangGraph workflow
 Interactive Streamlit UI
 Avatar assistant (Zara) with dynamic states
@@ -112,7 +115,9 @@ Example:
 
 
 
-##🔗 Technologies Used
+---
+
+## 🔗 Technologies Used
 LangGraph
 LangChain
 OpenAI API
